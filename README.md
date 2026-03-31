@@ -1,0 +1,2 @@
+# vacationmode
+Automate business operations
